@@ -83,3 +83,132 @@ body {
 .loading-dot:nth-child(1) { animation-delay: 0s; }
 .loading-dot:nth-child(2) { animation-delay: 0.2s; }
 .loading-dot:nth-child(3) { animation-delay: 0.4s; }
+
+/* Seasonal Halloween theme, scoped to the signed-in chat page. */
+.halloween-theme {
+  --halloween-ink: #251632;
+  --halloween-orange: #e86a24;
+  --halloween-orange-dark: #bc4e16;
+  --halloween-cream: #fff9f1;
+  --halloween-parchment: #fff5e9;
+  background: var(--halloween-parchment);
+}
+
+.halloween-banner {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 8px 16px;
+  border-bottom: 2px solid var(--halloween-orange);
+  background: linear-gradient(105deg, #21152f 0%, #392047 58%, #572718 100%);
+  color: #fff8ec;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.halloween-banner > span:first-child,
+.halloween-banner-bat {
+  font-size: 1rem;
+  letter-spacing: normal;
+}
+
+.halloween-banner-divider {
+  color: #ffad5a;
+}
+
+.halloween-banner-note {
+  color: #e8d4eb;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+.halloween-theme > .flex.flex-1.min-h-0.bg-slate-50 {
+  background-color: var(--halloween-parchment);
+  background-image:
+    radial-gradient(ellipse at 76% 8%, rgb(255 196 137 / 19%), transparent 34%),
+    radial-gradient(ellipse at 14% 88%, rgb(205 166 221 / 13%), transparent 36%);
+}
+
+.halloween-theme aside {
+  border-color: #ead8c6;
+  background-color: var(--halloween-cream);
+}
+
+.halloween-theme aside > div:first-child {
+  border-color: #ead8c6;
+}
+
+.halloween-theme main > header {
+  border-color: #493451;
+  background-color: var(--halloween-ink);
+}
+
+.halloween-theme main > header h1 {
+  color: #fff8ec;
+}
+
+.halloween-theme main > header button:hover {
+  background-color: rgb(255 255 255 / 10%);
+}
+
+.halloween-theme main > header button svg {
+  color: #f1c894;
+}
+
+.halloween-theme main > header .text-slate-500 {
+  color: #cbb9d1;
+}
+
+.halloween-theme .bg-columbia-600 {
+  background-color: var(--halloween-orange);
+}
+
+.halloween-theme [class~="hover:bg-columbia-700"]:hover {
+  background-color: var(--halloween-orange-dark);
+}
+
+.halloween-theme .text-columbia-500,
+.halloween-theme .text-columbia-600 {
+  color: var(--halloween-orange-dark);
+}
+
+.halloween-theme .bg-columbia-50,
+.halloween-theme [class~="hover:bg-columbia-50"]:hover {
+  background-color: #fff0df;
+}
+
+.halloween-theme .border-columbia-400,
+.halloween-theme [class~="hover:border-columbia-400"]:hover {
+  border-color: #f3a56f;
+}
+
+.halloween-theme main > div.border-t {
+  border-color: #ead8c6;
+  background-color: var(--halloween-cream);
+}
+
+.halloween-theme main input[type='text'] {
+  border-color: #dfcbb8;
+}
+
+.halloween-theme main input[type='text']:focus {
+  --tw-ring-color: var(--halloween-orange);
+}
+
+@media (max-width: 520px) {
+  .halloween-banner {
+    gap: 7px;
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+  }
+
+  .halloween-banner-note,
+  .halloween-banner-bat {
+    display: none;
+  }
+}

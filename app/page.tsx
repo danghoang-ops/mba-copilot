@@ -724,8 +724,15 @@ export default function Home() {
 
   return (
     <PasswordGate>
-      <div className="flex flex-col h-screen">
+      <div className="halloween-theme flex flex-col h-screen">
         {diagnostics && !diagnostics.ok && <SetupDiagnostics result={diagnostics} />}
+        <div className="halloween-banner" role="banner" aria-label="Halloween Study Hall">
+          <span aria-hidden="true">🎃</span>
+          <span>Halloween Study Hall</span>
+          <span className="halloween-banner-divider" aria-hidden="true">✦</span>
+          <span className="halloween-banner-note">A little spooky. A lot studious.</span>
+          <span className="halloween-banner-bat" aria-hidden="true">🦇</span>
+        </div>
         <div className="flex flex-1 min-h-0 bg-slate-50">
         {/* Error Banner */}
         {error && (
